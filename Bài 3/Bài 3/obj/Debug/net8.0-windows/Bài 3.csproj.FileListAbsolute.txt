@@ -1,0 +1,16 @@
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\bin\Debug\net8.0-windows\Bài 3.exe
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\bin\Debug\net8.0-windows\Bài 3.deps.json
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\bin\Debug\net8.0-windows\Bài 3.runtimeconfig.json
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\bin\Debug\net8.0-windows\Bài 3.dll
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\bin\Debug\net8.0-windows\Bài 3.pdb
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài_3.Form1.resources
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.csproj.GenerateResource.cache
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.AssemblyInfoInputs.cache
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.AssemblyInfo.cs
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.csproj.CoreCompileInputs.cache
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.dll
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\refint\Bài 3.dll
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.pdb
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\Bài 3.genruntimeconfig.cache
+C:\Users\dodon\Desktop\Bài tập LTNC\BT2\Bài 3\Bài 3\obj\Debug\net8.0-windows\ref\Bài 3.dll
